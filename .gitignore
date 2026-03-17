@@ -1,0 +1,14 @@
+venv/
+.env/
+.venv/
+__pycache__/
+*.pyc
+uploads/
+processed/
+.env
+.flaskenv
+*.log
+celerybeat-schedule.db
+celerybeat.pid
+.DS_Store
+Thumbs.db
